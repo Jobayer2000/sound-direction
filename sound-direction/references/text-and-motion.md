@@ -1,0 +1,20 @@
+# On-screen text and cue grammar
+
+Decide three things separately. **Entrance** signals hierarchy, **hold** is the actual reading window, and **exit** makes room for the next beat. Start with stable type and a simple cut or fade. Introduce movement if it shows a relationship, implies a plausible source, or supports navigation. Timing is a design decision. Use export frame rate, language, audience, and the rest of the shot to judge it.
+
+| Text or visual job | Entrance and hold | Optional cue and sync point |
+|---|---|---|
+| Lower third / name | Show the complete name and role together. Fade or make a small, deliberate move, then settle before the viewer needs to read. | Usually quiet. Where a larger program identity justifies it, use one soft cue at the settled reveal, away from an important spoken name. |
+| Chapter card | Cut or fade the title in, leave a clear hold, cut away on the next story beat. | Start ambience early or let a musical phrase land. An additional transient is optional. |
+| Source quote / document highlight | Establish page, date or attribution and context. Reveal the complete line, then add a low-motion underline, contrast change or highlight mask. Keep original wording distinguishable from editorial labels. | Usually quiet. A pen stroke fits a visible hand or a clearly stylized annotation. If a subtle accent is needed, test once at the active highlight. Avoid alarm or confirmation semantics around an allegation. |
+| Data label / key number | Reveal axes, unit and context first. Animate a value only when the motion helps show a meaningful change. Hold the settled number and source. | A single quiet click at the key comparison or settled state can work in an explainer. Avoid a rise-and-hit that overstates the result. |
+| Being typed on-screen | Motivate with an actual writing action, software demo, or clearly fictional interface. Short text can appear by meaningful unit and remain fully visible afterward. | Use authentic or designed keys with plausible variation. Group them into short bursts and protect speech. Reserve carriage-return sounds for a world where that action makes sense. |
+| Search, select, error or confirmed state | Show the state using shape, text or a clear icon along with color if useful. | A brief click can support an action. A distinct chime or beep can support an actual confirmed state. Keep the viewer able to understand the change muted. |
+| Captions and essential subtitles | Use the delivery spec, readable contrast, grammatical breaks, and timing that supports reading. Protect names, interviews and subtitles from graphic collisions. | Keep decorative sounds away from caption reveals. Caption significant sounds when the intended audience needs that information. |
+
+## Timing and accessibility
+
+- Use hold time after the text has become fully legible. Count the work the viewer is doing at the same time, such as reading captions or scanning a table. Validate at the actual exported size on a phone and let someone unfamiliar with the edit read it at speed. A short entrance around 0.15–0.35 seconds can be a trial for simple titles. It is a design starting point, separate from hold time and from subtitle standards.
+- Prefer word, phrase, or whole-line reveals for Bengali. Verify conjuncts, vowel signs and natural line breaks in the actual render. If a typing effect is required, keep the text fully shaped and reveal with a mask, or verify that reveal units preserve whole orthographic syllables throughout. Do not step through raw code points or show partially drawn characters.
+- Use enough contrast on changing footage, practical display margins, readable placement, and a stable reading frame. Avoid repetitive motion and rapid flashing. A reduced-motion or static version is useful when the format allows it. Verify any formal accessibility requirements for the destination.
+- Test muted and audio-only to find hidden dependencies. The visual must carry document selections and interface state. Captions, descriptive speech and intelligible mixes can carry essential information when a viewer does not see the graphic.
